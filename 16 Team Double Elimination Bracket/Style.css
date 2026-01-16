@@ -1,0 +1,290 @@
+/*Background colour for inside & outside container*/
+*{
+  margin: 0px;
+}
+
+body{
+  margin: 5px;
+  min-height: 750dvh;
+  background: linear-gradient(to bottom,rgba(241,96,46,1) 0%, rgba(241,96,46,0.8) 45%, rgba(241,96,46,0.6) 100%);
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bolder;
+  text-align: center;
+  font-size: x-large;
+}
+
+.Container{
+  display: flex;
+  column-gap: normal;
+}
+
+
+/*Branch Style, Branch Size & Display */
+
+.Branch_1{
+  height: 1050px;
+  width: 320px;
+  margin-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+  
+}
+
+.Branch_2{
+  height: 1000px;
+  width: 320px;
+  margin-top: 15%;
+  margin-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+.Branch_3{
+  height: 900px;
+  width: 320px;
+  margin-top: 20%;
+  margin-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+.Branch_4{
+  height: 450px;
+  width: 320px;
+  margin-top: 45.3%;
+  margin-right: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+.Branch_5{
+  height: 500px;
+  width: 295px;
+  margin-top: 15%;
+  margin-right: 45px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+.Branch_6{
+  height: 200px;
+  width: 295px;
+  margin-top: 45%;
+  margin-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+.Branch_7{
+  height: 200px;
+  width: 295px;
+  margin-top: 38%;
+  margin-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: medium;
+
+}
+
+/*Object Style*/
+
+.Object_01:nth-child(even) , .Object_02:nth-child(even) , .Object_03:nth-child(even) , .Object_04:nth-child(even) , .Object_05:nth-child(even) , .Object_06:nth-child(even) , .Object_07:nth-child(even){
+  display: flex;
+  grid-template-columns: 235px 100px;
+  grid-template-columns: 55px 55px;
+  background-color: #EB3C07;
+  width: 310px;
+  padding-top: 12px;
+  padding-left: 10px;
+  padding-bottom: 15px;
+  border-radius: 18px;
+  border-style: solid;
+  border-color: black;
+}
+
+.Object_01:nth-child(odd) , .Object_02:nth-child(odd) , .Object_03:nth-child(odd) , .Object_04:nth-child(odd) , .Object_05:nth-child(odd) , .Object_06:nth-child(odd) , .Object_07:nth-child(odd){
+  display: flex;
+  grid-template-columns: 235px 100px;
+  grid-template-columns: 55px 55px;
+  background-color: #EB3C07;
+  width: 310px;
+  padding-top: 12px;
+  padding-left: 10px;
+  padding-bottom: 15px;
+  border-radius: 18px;
+  border-style: solid;
+  border-color: black;
+}
+
+.Name_Forward{
+  display: flex;
+  align-items: center;
+  text-indent: 6px;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  width: 265px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 4px;
+  background-color: white;
+}
+
+
+/*Match Data Sizes*/
+select{
+  margin-top: 2px;
+  width: 50px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 4px;
+}
+
+select.Name{
+  margin-top: 2px;
+  margin-bottom: 2px;
+  width: 275px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 4px;
+}
+
+.Match_01{
+  width: 280px;
+}
+
+.Object_01{
+  margin-top: 5%;
+  margin-right: 5%;
+}
+
+.Match_02{
+  height: 185px;
+}
+
+.Object_02{
+  margin-top: 5%;
+  margin-right: 5%;
+}
+
+.Match_03{
+  height: 185px;
+}
+
+.Object_03{
+  margin-top: 5%;
+  margin-right: 5%;
+}
+
+.Match_04{
+  width: 300px;
+  height: 184px;
+}
+
+.Object_04{
+  margin-top: 5%;
+  margin-right: 15%;
+}
+
+.Match_05{
+  width: 280px;
+}
+
+.Object_05{
+  margin-top: 74%;
+  margin-left: 5%;
+}
+
+.Match_06{
+  width: 250px;
+}
+
+.Object_06{
+  margin-top: 5%;
+}
+
+.Object_07{
+  margin-top: 5%;
+}
+
+.First:hover{
+  background-color: white;
+  color: black;
+  font-size: 30px;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+.First{
+  background-color: rgb(241,96,46);
+  color: black;
+  font-size: 30px;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+label.number{
+  font-size: 30px;
+}
+
+.Link_Style{
+  margin-top: 10px;
+}
+
+/* Popup Container */
+#popup{
+  display: none; /* Initially hidden */
+  position: fixed; /* Fixed position on the screen */
+  top: 50%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-50%, -50%); /* Center perfectly */
+  width: 300px; /* Width of the popup */
+  height: 250px; /* Height of the popup */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Drop shadow */
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+/* Image inside Popup */
+#popupGif{
+  width: 100%; /* Make the GIF fit inside the popup */
+  height: 100%; /* Maintain the height */
+  object-fit: contain; /* Ensures the GIF scales properly */
+  border-radius: 10px; /* Match border radius */
+}
+
+/* Popup Overlay */
+#popupOverlay{
+  display: none; /* Initially hidden */
+  position: fixed; /* Covers the entire screen */
+  top: 0;
+  left: 0;
+  width: 100vw; /* Full viewport width */
+  height: 100vh; /* Full viewport height */
+  z-index: 999; /* Just below the popup */
+}

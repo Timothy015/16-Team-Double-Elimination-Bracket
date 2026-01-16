@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link style rel="stylesheet" href="Style.css">
+    <title>16 Team Double Elimination Bracket</title>
+</head>
+<h1 style="color: white;">16 Team Double Elimination</h1>
+<h2 style="color: white;">Double Elimination</h2>
+<body>
+<!--You can link your own google docs here.-->
+    <div class="Link_Style">
+            <label><a target="_blank" class='First' href="https://docs.google.com/spreadsheets/d/1V1Ij6gxodHO_w_atcTQYpM6SN3I6Q1Cxq1tBkWOjMa0/edit?gid=0#gid=0">Player List</a></label>
+        </div>
+        <br>
+        <form name = "FormId1" class="formId00">
+            <label class="number" style="color: white;">Winner Needs</label>
+
+            <select name="Result0" id="Result0" class="Result00 ResulT0">
+                <option value="1">1</option>
+
+
+            </select>
+            <label class="number" style="color: white;">Win To Move On</label>
+        </form>
+
+<div class="Container">
+<!--Code for Popup and Audio-->
+<!--Make sure when adding your own files that is follows the same naming-->
+<div id="popup" style="display: none; position: fixed; top: 50% left 50%; transform: translate(-50%, -50%); z-index: 1000;">
+    <img id="popupGif" src="Default.gif" alt="Popup GIF" style="width: 300px;" height="auto">
+<audio id="winAudio" preload="auto" src="audio/Win.mp3"></audio>
+<audio id="loseAudio" preload="auto" src="audio/Lose.mp3"></audio>
+<audio id="knockoutAudio" preload="auto" src="audio/Knockout.mp3"></audio>
+<audio id="defaultAudio" preload="auto" src="audio/Default.mp3"></audio>
+
+</div>
+<!----------------------------Round Robin----------------------------------->
+    <div class="Branch_1">
+  
+  
+        <!--Game 1-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 1 ROUND ROBIN</h3>
+                <div><select class="Name" type="text" id="Player01"></select></div>
+
+                <div>
+                <form name="FormId1" class="Results">
+                <select id="Result1">
+                    <option value="0">0</option>
+                    <option value="1">W</option>
+                    <option value="2">L</option>
+
+                </select>
+                </form>
+                </div>
+
+                <div><select class="Name" type="text" id="Player02"></select></div>
+                
+                <div>
+                <form name="FormId2" class="Results">
+                <select id="Result2">
+                    <option value="0">0</option>
+                    <option value="1">W</option>
+                    <option value="2">L</option>
+
+                </select>
+                </form>
+                </div>
+            </div>
+        
+        </div>
+
+  
+        <!--Game 2-->
+        <div class="Object_01">
+                <div class="Match_01"><h3>GAME 2 ROUND ROBIN</h3>
+                <div><select class="Name" type="text" id="Player03"></select></div>
+
+                <div>
+                <form name="FormId3" class="Results">
+                <select id="Result3">
+                    <option value="0">0</option>
+                    <option value="1">W</option>
+                    <option value="2">L</option>
+
+                </select>
+                </form>
+                </div>
+
+                <div><select class="Name" type="text" id="Player04"></select></div>
+                
+                <div>
+                <form name="FormId4" class="Results">
+                <select id="Result4">
+                    <option value="0">0</option>
+                    <option value="1">W</option>
+                    <option value="2">L</option>
+
+                </select>
+                </form>
+                </div>
+            </div>
+        
+        </div>
+    
+    
+        <!--Game 3-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 3 ROUND ROBIN</h3>
+                    <div><select class="Name" type="text" id="Player05"></select></div>
+    
+                    <div>
+                    <form name="FormId5" class="Results">
+                    <select id="Result5">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player06"></select></div>
+                    
+                    <div>
+                    <form name="FormId6" class="Results">
+                    <select id="Result6">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+        </div>
+
+
+        <!--Game 4-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 4 ROUND ROBIN</h3>
+                    <div><select class="Name" type="text" id="Player07"></select></div>
+    
+                    <div>
+                    <form name="FormId7" class="Results">
+                    <select id="Result7">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player08"></select></div>
+                    
+                    <div>
+                    <form name="FormId8" class="Results">
+                    <select id="Result8">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+        <!--Game 5-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 5 ROUND ROBIN</h3>
+                    <div><select class="Name" type="text" id="Player09"></select></div>
+    
+                    <div>
+                    <form name="FormId9" class="Results">
+                    <select id="Result9">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player10"></select></div>
+                    
+                    <div>
+                    <form name="FormId10" class="Results">
+                    <select id="Result10">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+        <!--Game 6-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 6 ROUND ROBIN</h3>
+                    <div><select class="Name" type="text" id="Player11"></select></div>
+    
+                    <div>
+                    <form name="FormId11" class="Results">
+                    <select id="Result11">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player12"></select></div>
+                    
+                    <div>
+                    <form name="FormId12" class="Results">
+                    <select id="Result12">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+        <!--Game 7-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 7 ROUND ROBIN</h3>
+                    <div><select class="Name" type="text" id="Player13"></select></div>
+    
+                    <div>
+                    <form name="FormId13" class="Results">
+                    <select id="Result13">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player14"></select></div>
+                    
+                    <div>
+                    <form name="FormId14" class="Results">
+                    <select id="Result14">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+        <!--Game 8-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 8 ROUND ROBIN</h3>
+                <div><select class="Name" type="text" id="Player15"></select></div>
+    
+                    <div>
+                    <form name="FormId15" class="Results">
+                    <select id="Result15">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div><select class="Name" type="text" id="Player16"></select></div>
+                    
+                    <div>
+                    <form name="FormId16" class="Results">
+                    <select id="Result16">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+    
+<!-------------------Loser Bracket First Loss--------------------->
+    
+         <!--Game 9-->
+        <div class="Object_01">
+            <div class="Match_01"><h3>GAME 9 KNOCKOUT</h3>
+                    <div class="Name_Forward" type="text" id="Player17">Player</div>
+    
+                    <div>
+                    <form name="FormId17" class="Results">
+                    <select id="Result17">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div class="Name_Forward" type="text" id="Player18">Player</div>
+                    
+                    <div>
+                    <form name="FormId18" class="Results">
+                    <select id="Result18">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+            <!--Game 10-->
+            <div class="Object_01">
+                <div class="Match_01"><h3>GAME 10 KNOCKOUT</h3>
+                    <div class="Name_Forward" type="text" id="Player19">Player</div>
+    
+                    <div>
+                    <form name="FormId19" class="Results">
+                    <select id="Result19">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div class="Name_Forward" type="text" id="Player20">Player</div>
+                    
+                    <div>
+                    <form name="FormId20" class="Results">
+                    <select id="Result20">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+            <!--Game 11-->
+            <div class="Object_01">
+                <div class="Match_01"><h3>GAME 11 KNOCKOUT</h3>
+                    <div class="Name_Forward" type="text" id="Player21">Player</div>
+    
+                    <div>
+                    <form name="FormId21" class="Results">
+                    <select id="Result21">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div class="Name_Forward" type="text" id="Player22">Player</div>
+                    
+                    <div>
+                    <form name="FormId22" class="Results">
+                    <select id="Result22">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+
+
+            <!--Game 12-->
+            <div class="Object_01">
+                <div class="Match_01"><h3>GAME 12 KNOCKOUT</h3>
+                    <div class="Name_Forward" type="text" id="Player23">Player</div>
+    
+                    <div>
+                    <form name="FormId23" class="Results">
+                    <select id="Result23">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+    
+                    <div class="Name_Forward" type="text" id="Player24">Player</div>
+                    
+                    <div>
+                    <form name="FormId24" class="Results">
+                    <select id="Result24">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+                </div>
+            
+            </div>
+    </div>
+<!--End of Branch 1-->
+
+
+<!---Round Robin Winners & Second Round of Losers---->
+    <div class="Branch_2">
+
+
+        <!--Game 13-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 13 WINNER BRACKET</h3>
+                    <div class="Name_Forward" type="text" id="Player25">Player</div>
+
+                    <div>
+                    <form name="FormId25" class="Results">
+                    <select id="Result25">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+
+                    </select>
+                    </form>
+                    </div>
+
+                    <div class="Name_Forward" type="text" id="Player26">Player</div>
+                
+                    <div>
+                    <form name="FormId26" class="Results">
+                    <select id="Result26">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 14-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 14 WINNER BRACKET</h3>
+                    <div class="Name_Forward" type="text" id="Player27">Player</div>
+        
+                    <div>
+                    <form name="FormId27" class="Results">
+                    <select id="Result27">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                    <div class="Name_Forward" type="text" id="Player28">Player</div>
+                        
+                    <div>
+                    <form name="FormId28" class="Results">
+                    <select id="Result28">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+                
+        </div>
+
+        
+        <!--Game 15-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 15 WINNER BRACKET</h3>
+                <div class="Name_Forward" type="text" id="Player29">Player</div>
+
+                    <div>
+                    <form name="FormId29" class="Results">
+                    <select id="Result29">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+
+                    </select>
+                    </form>
+                    </div>
+
+                <div class="Name_Forward" type="text" id="Player30">Player</div>
+                
+                    <div>
+                    <form name="FormId30" class="Results">
+                    <select id="Result30">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 16-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 16 WINNER BRACKET</h3>
+                <div class="Name_Forward" type="text" id="Player31">Player</div>
+        
+                    <div>
+                    <form name="FormId31" class="Results">
+                    <select id="Result31">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player32">Player</div>
+                        
+                    <div>
+                    <form name="FormId32" class="Results">
+                    <select id="Result32">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+<!--Losers Bracket Round 2-->
+
+
+        <!--Game 17-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 17 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player33">Player</div>
+        
+                    <div>
+                    <form name="FormId33" class="Results">
+                    <select id="Result33">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player34">Player</div>
+                        
+                    <div>
+                    <form name="FormId34" class="Results">
+                    <select id="Result34">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+        
+        
+        <!--Game 18-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 18 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player35">Player</div>
+        
+                    <div>
+                    <form name="FormId35" class="Results">
+                    <select id="Result35">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player36">Player</div>
+                        
+                    <div>
+                    <form name="FormId36" class="Results">
+                    <select id="Result36">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 19-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 19 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player37">Player</div>
+        
+                    <div>
+                    <form name="FormId37" class="Results">
+                        <select id="Result37">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+    
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player38">Player</div>
+                        
+                    <div>
+                    <form name="FormId38" class="Results">
+                    <select id="Result38">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 20-->
+        <div class="Object_02">
+            <div class="Match_02"><h3>GAME 20 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player39">Player</div>
+        
+                    <div>
+                    <form name="FormId39" class="Results">
+                    <select id="Result39">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player40">Player</div>
+                        
+                    <div>
+                    <form name="FormId40" class="Results">
+                    <select id="Result40">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+    </div> 
+<!--End of Branch 2-->
+
+
+<!--Winners Round 2 & Losers Round 3-->
+    <div class="Branch_3">
+
+    
+        <!--Game 21-->
+        <div class="Object_03">
+            <div class="Match_03"><h3>GAME 21 WINNER BRACKET</h3>
+                <div class="Name_Forward" type="text" id="Player41">Player</div>
+        
+                    <div>
+                    <form name="FormId41" class="Results">
+                    <select id="Result41">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player42">Player</div>
+                        
+                    <div>
+                    <form name="FormId42" class="Results">
+                    <select id="Result42">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 22-->
+        <div class="Object_03">
+            <div class="Match_03"><h3>GAME 22 WINNER BRACKET</h3>
+                <div class="Name_Forward" type="text" id="Player43">Player</div>
+        
+                    <div>
+                    <form name="FormId43" class="Results">
+                    <select id="Result43">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player44">Player</div>
+                        
+                    <div>
+                    <form name="FormId44" class="Results">
+                    <select id="Result44">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+<!--Losers-->
+
+
+        <!--Game 23-->
+        <div class="Object_03">
+            <div class="Match_03"><h3>GAME 23 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player45">Player</div>
+        
+                    <div>
+                    <form name="FormId45" class="Results">
+                    <select id="Result45">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player46">Player</div>
+                        
+                    <div>
+                    <form name="FormId46" class="Results">
+                    <select id="Result46">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+
+        <!--Game 24-->
+        <div class="Object_03">
+            <div class="Match_03"><h3>GAME 24 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player47">Player</div>
+        
+                    <div>
+                    <form name="FormId47" class="Results">
+                    <select id="Result47">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player48">Player</div>
+                        
+                    <div>
+                    <form name="FormId48" class="Results">
+                    <select id="Result48">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+        
+        </div>
+
+    </div> 
+<!--End of Branch 3-->
+
+<!--Loser Round 4-->
+    <div class="Branch_4">
+
+
+        <!--Game 25-->
+        <div class="Object_04">
+            <div class="Match_04"><h3>GAME 25 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player49">Player</div>
+        
+                    <div>
+                    <form name="FormId49" class="Results">
+                    <select id="Result49">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player50">Player</div>
+                        
+                    <div>
+                    <form name="FormId50" class="Results">
+                    <select id="Result50">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+
+        </div>
+
+
+
+        <!--Game 26-->
+        <div class="Object_04">
+            <div class="Match_04"><h3>GAME 26 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player51">Player</div>
+        
+                    <div>
+                    <form name="FormId51" class="Results">
+                    <select id="Result51">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player52">Player</div>
+                        
+                    <div>
+                    <form name="FormId52" class="Results">
+                    <select id="Result52">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+
+        </div>
+
+    </div>
+<!--End of Branch 4-->
+
+
+<!--Semi-Final Winner & Loser Round 5-->
+
+
+    <div class="Branch_5">
+
+
+<!--Winner Bracket Semi-Final-->
+        <!--Game 27-->
+        <div class="Object_05">
+            <div class="Match_05"><h3>GAME 27 SEMI-FINAL</h3>
+                <div class="Name_Forward" type="text" id="Player53">Player</div>
+        
+                    <div>
+                    <form name="FormId53" class="Results">
+                    <select id="Result53">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player54">Player</div>
+                        
+                    <div>
+                    <form name="FormId54" class="Results">
+                    <select id="Result54">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">L</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+
+        </div>
+
+<!--Loser Round 5-->
+
+
+        <!--Game 28-->
+        <div class="Object_05">
+            <div class="Match_05"><h3>GAME 28 KNOCKOUT</h3>
+                <div class="Name_Forward" type="text" id="Player55">Player</div>
+        
+                    <div>
+                    <form name="FormId55" class="Results">
+                    <select id="Result55">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+        
+                <div class="Name_Forward" type="text" id="Player56">Player</div>
+                        
+                    <div>
+                    <form name="FormId56" class="Results">
+                    <select id="Result56">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+            </div>
+
+        </div>
+
+    </div>
+<!--End of Branch 5-->
+
+
+<!--Loser Semi-Finals-->
+
+    <div class="Branch_6">
+
+      
+        <!--Game 29-->
+        <div class="Object_06">
+            <div class="Match_06"><h3>GAME 29 SEMI-FINAL</h3>
+                <div class="Name_Forward" type="text" id="Player57">Player</div>
+        
+                    <div>
+                    <form name="FormId57" class="Results">
+                    <select id="Result57">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+              
+                <div class="Name_Forward" type="text" id="Player58">Player</div>
+                        
+                    <div>
+                    <form name="FormId58" class="Results">
+                    <select id="Result58">
+                        <option value="0">0</option>
+                        <option value="1">W</option>
+                        <option value="2">KO</option>
+        
+                    </select>
+                    </form>
+                    </div>
+
+                </div>
+
+            </div>
+
+    </div>
+<!--End of Branch 6-->
+
+
+<!--FINALS-->
+
+    <div class="Branch_7">
+
+
+        <!--Game 30 & 31 FINALS-->
+        <div class="Object_07">
+            <div class="Match_07"><h1>FINALS</h1>
+                <div class="Name_Forward" type="text" id="Player59">Player</div>
+    
+                <div>
+                <form name="FormId59" class="Results">
+                <select id="Result59">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                    <option value="2">W</option>
+                    <option value="3">L1</option>
+                    <option value="4">KO</option>
+    
+                </select>
+                </form>
+                </div>
+    
+                <div class="Name_Forward" type="text" id="Player60">Player</div>
+                    
+                <div>
+                <form name="FormId60" class="Results">
+                <select id="Result60">
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                    <option value="2">W</option>
+                    <option value="3">L1</option>
+                    <option value="4">KO</option>
+    
+                </select>
+                </form>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="Main.js"></script>
+</body>
+</html> 
